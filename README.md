@@ -43,19 +43,9 @@ A fork of [Orca](https://github.com/stablyai/orca), the open source IDE for codi
 
 **Tech:** TypeScript, Docker, Linux
 
-### [OmegChat](https://github.com/deep-bhikadiya/omegchat)
-
-A random video chat app inspired by Omegle, with peer-to-peer video, live text chat, and quick partner switching.
-
-**Tech:** React, Node.js, Express, Socket.io, WebRTC
-
 ### [bomberman-online](https://github.com/deep-bhikadiya/bomberman-online)
 
 A browser-based multiplayer Bomberman game built with JavaScript, HTML, and CSS. The project focuses on real-time gameplay and interactive multiplayer functionality.
-
-### Fuel-tracker
-
-A simple web application for tracking fuel usage and monitoring consumption and efficiency over time.
 
 ### Chat System for ERP Users
 
