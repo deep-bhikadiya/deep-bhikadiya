@@ -80,7 +80,7 @@ I contribute fixes, features, and tests to open source projects, many of them bu
 
 **Web Developer**
 Sedani Digital Private Limited
-Full-time, 1 year completed, currently working here
+December 2025 to Present
 
 **Web Developer Intern**
 Sedani Digital Private Limited
