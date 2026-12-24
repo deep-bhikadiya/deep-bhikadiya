@@ -13,7 +13,7 @@
 
 ## About Me
 
-I'm a web developer with around two years of experience building and maintaining web applications. I enjoy working across both backend and frontend development, managing Linux servers, and finding practical solutions to technical problems.
+I'm a web developer with around three years of experience building and maintaining web applications. I enjoy working across both backend and frontend development, managing Linux servers, and finding practical solutions to technical problems.
 
 Over time, I've had the opportunity to work on everything from real-time communication systems and AI-powered chatbots to server automation and network infrastructure. I like understanding how things work under the hood and building solutions that are reliable and easy to maintain.
 
@@ -25,25 +25,23 @@ Over time, I've had the opportunity to work on everything from real-time communi
 ## Technical Skills
 
 **Languages & Technologies**
-PHP, Node.js, JavaScript, MySQL, HTML, CSS
+PHP, Node.js, JavaScript, TypeScript, MySQL, HTML, CSS
 
 **Frameworks & Tools**
-Nginx, Socket.io, Ratchet, Tailwind CSS, Bootstrap
+React, Express, Socket.io, WebRTC, Ratchet, Nginx, Tailwind CSS, Bootstrap
 
 **Systems & Infrastructure**
-Linux, command-line tools, server management, deployment, automation
+Linux, Docker, command-line tools, server management, deployment, automation
 
 ---
 
 ## Featured Projects
 
-### [bomberman-online](https://github.com/deep-bhikadiya/bomberman-online)
+### [Orca Team](https://github.com/deep-bhikadiya/orca-team)
 
-A browser-based multiplayer Bomberman game built with JavaScript, HTML, and CSS. The project focuses on real-time gameplay and interactive multiplayer functionality.
+A fork of [Orca](https://github.com/stablyai/orca), the open source IDE for coding agents, that adds a shared server for teams. I've added separate accounts and roles, per-project access, shared agent chats, an activity log, and a Docker setup for Linux.
 
-### [Fuel-tracker](https://github.com/deep-bhikadiya/Fuel-tracker)
-
-A simple web application for tracking fuel usage and monitoring consumption and efficiency over time.
+**Tech:** TypeScript, Docker, Linux
 
 ### Chat System for ERP Users
 
@@ -63,13 +61,32 @@ Designed and deployed a VPN-based setup for secure remote access and traffic mon
 
 ---
 
+## Open Source Contributions
+
+I contribute fixes, features, and tests to open source projects, many of them built on the Stellar network. A few merged pull requests:
+
+* **[SciML/FiniteElementMethod.jl](https://github.com/SciML/FiniteElementMethod.jl/pull/180)**: report unsupported Ferrite interpolations before assembly
+* **[Pulsefy/Soter](https://github.com/Pulsefy/Soter/pull/901)**: review queue locking and conflict resolution
+* **[Disciplr-Org/Disciplr-backend](https://github.com/Disciplr-Org/Disciplr-backend/pull/914)**: cursor-based pagination for the notifications list
+* **[codebestia/clicked](https://github.com/codebestia/clicked/pull/319)**: safety number verification UI
+* **[StellarEdu/StellarEduPay](https://github.com/StellarEdu/StellarEduPay/pull/685)**: scope payment queries by school
+* **[BuidlZone-Labs/zicket-backend](https://github.com/BuidlZone-Labs/zicket-backend/pull/156)**: fix a race condition in duplicate email signups
+
+[See all my merged pull requests](https://github.com/search?q=author%3Adeep-bhikadiya+type%3Apr+is%3Amerged+-user%3Adeep-bhikadiya&type=pullrequests)
+
+---
+
 ## Experience
+
+**Web Developer**
+Sedani Digital Private Limited
+December 2025 to Present
 
 **Web Developer Intern**
 Sedani Digital Private Limited
 April 2023 to April 2025
 
-During my time at Sedani Digital, I worked on a range of web-based applications and internal tools. My work involved both backend and frontend development, deployment, maintenance, automation, and Linux server management.
+During my internship at Sedani Digital, I worked on a range of web-based applications and internal tools. My work involved both backend and frontend development, deployment, maintenance, automation, and Linux server management.
 
 The experience gave me the opportunity to work on real-world problems, learn how production systems are managed, and improve my approach to building maintainable applications.
 
