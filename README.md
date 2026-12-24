@@ -25,23 +25,35 @@ Over time, I've had the opportunity to work on everything from real-time communi
 ## Technical Skills
 
 **Languages & Technologies**
-PHP, Node.js, JavaScript, MySQL, HTML, CSS
+PHP, Node.js, JavaScript, TypeScript, MySQL, HTML, CSS
 
 **Frameworks & Tools**
-Nginx, Socket.io, Ratchet, Tailwind CSS, Bootstrap
+React, Express, Socket.io, WebRTC, Ratchet, Nginx, Tailwind CSS, Bootstrap
 
 **Systems & Infrastructure**
-Linux, command-line tools, server management, deployment, automation
+Linux, Docker, command-line tools, server management, deployment, automation
 
 ---
 
 ## Featured Projects
 
+### [Orca Team](https://github.com/deep-bhikadiya/orca-team)
+
+A fork of [Orca](https://github.com/stablyai/orca), the open source IDE for coding agents, that adds a shared server for teams. I've added separate accounts and roles, per-project access, shared agent chats, an activity log, and a Docker setup for Linux.
+
+**Tech:** TypeScript, Docker, Linux
+
+### [OmegChat](https://github.com/deep-bhikadiya/omegchat)
+
+A random video chat app inspired by Omegle, with peer-to-peer video, live text chat, and quick partner switching.
+
+**Tech:** React, Node.js, Express, Socket.io, WebRTC
+
 ### [bomberman-online](https://github.com/deep-bhikadiya/bomberman-online)
 
 A browser-based multiplayer Bomberman game built with JavaScript, HTML, and CSS. The project focuses on real-time gameplay and interactive multiplayer functionality.
 
-### [Fuel-tracker](https://github.com/deep-bhikadiya/Fuel-tracker)
+### Fuel-tracker
 
 A simple web application for tracking fuel usage and monitoring consumption and efficiency over time.
 
@@ -60,6 +72,21 @@ Developed an AI-powered chatbot with features such as human takeover, admin moni
 ### VPN with MITMProxy for Secure Remote Access & Monitoring
 
 Designed and deployed a VPN-based setup for secure remote access and traffic monitoring using OpenVPN, MITMProxy, and Bash scripting.
+
+---
+
+## Open Source Contributions
+
+I contribute fixes, features, and tests to open source projects, many of them built on the Stellar network. A few merged pull requests:
+
+* **[SciML/FiniteElementMethod.jl](https://github.com/SciML/FiniteElementMethod.jl/pull/180)**: report unsupported Ferrite interpolations before assembly
+* **[Pulsefy/Soter](https://github.com/Pulsefy/Soter/pull/901)**: review queue locking and conflict resolution
+* **[Disciplr-Org/Disciplr-backend](https://github.com/Disciplr-Org/Disciplr-backend/pull/914)**: cursor-based pagination for the notifications list
+* **[codebestia/clicked](https://github.com/codebestia/clicked/pull/319)**: safety number verification UI
+* **[StellarEdu/StellarEduPay](https://github.com/StellarEdu/StellarEduPay/pull/685)**: scope payment queries by school
+* **[BuidlZone-Labs/zicket-backend](https://github.com/BuidlZone-Labs/zicket-backend/pull/156)**: fix a race condition in duplicate email signups
+
+[See all my merged pull requests](https://github.com/search?q=author%3Adeep-bhikadiya+type%3Apr+is%3Amerged+-user%3Adeep-bhikadiya&type=pullrequests)
 
 ---
 
