@@ -43,10 +43,6 @@ A fork of [Orca](https://github.com/stablyai/orca), the open source IDE for codi
 
 **Tech:** TypeScript, Docker, Linux
 
-### [bomberman-online](https://github.com/deep-bhikadiya/bomberman-online)
-
-A browser-based multiplayer Bomberman game built with JavaScript, HTML, and CSS. The project focuses on real-time gameplay and interactive multiplayer functionality.
-
 ### Chat System for ERP Users
 
 Built a real-time chat system for ERP users with support for private and group conversations, online presence, and message persistence.
