@@ -13,7 +13,7 @@
 
 ## About Me
 
-I'm a web developer with around two years of experience building and maintaining web applications. I enjoy working across both backend and frontend development, managing Linux servers, and finding practical solutions to technical problems.
+I'm a web developer with around three years of experience building and maintaining web applications. I enjoy working across both backend and frontend development, managing Linux servers, and finding practical solutions to technical problems.
 
 Over time, I've had the opportunity to work on everything from real-time communication systems and AI-powered chatbots to server automation and network infrastructure. I like understanding how things work under the hood and building solutions that are reliable and easy to maintain.
 
@@ -78,11 +78,15 @@ I contribute fixes, features, and tests to open source projects, many of them bu
 
 ## Experience
 
+**Web Developer**
+Sedani Digital Private Limited
+Full-time, 1 year completed, currently working here
+
 **Web Developer Intern**
 Sedani Digital Private Limited
 April 2023 to April 2025
 
-During my time at Sedani Digital, I worked on a range of web-based applications and internal tools. My work involved both backend and frontend development, deployment, maintenance, automation, and Linux server management.
+During my internship at Sedani Digital, I worked on a range of web-based applications and internal tools. My work involved both backend and frontend development, deployment, maintenance, automation, and Linux server management.
 
 The experience gave me the opportunity to work on real-world problems, learn how production systems are managed, and improve my approach to building maintainable applications.
 
